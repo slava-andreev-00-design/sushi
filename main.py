@@ -1,4 +1,3 @@
-cat > main.py <<'PY'
 import asyncio
 from aiogram import Bot, Dispatcher, F
 from aiogram.types import Message, CallbackQuery
@@ -94,4 +93,3 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-PY
